@@ -1,0 +1,75 @@
+# =========================
+# Xcode / Swift / SwiftUI
+# =========================
+
+# Build
+DerivedData/
+build/
+*.xcarchive
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.symbols
+*.app
+
+# User-specific Xcode files
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Workspace / project settings often user-local
+*.moved-aside
+*.swp
+*.orig
+*.rej
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Packages/
+Package.resolved
+
+# Keep SPM resolved for apps if you want reproducible builds:
+# (If you prefer committing it, remove the line above)
+# Package.resolved
+
+# CocoaPods
+Pods/
+*.xcworkspace
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# Tuist
+.tuist-cache/
+Tuist/.build/
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Instruments / profiling
+*.trace
+
+# macOS
+.DS_Store
+
+# JetBrains / VSCode
+.idea/
+.vscode/
+
+# Logs / temp
+*.log
+
+# Secrets (optional)
+*.env
+*.p12
+*.mobileprovision
+*.cer
